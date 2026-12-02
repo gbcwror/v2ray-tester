@@ -1,1 +1,2 @@
-
+https://raw.githubusercontent.com/Surfboardv2ray/TGParse/refs/heads/main/splitted/mixed
+https://raw.githubusercontent.com/barry-far/V2ray-Config/refs/heads/main/All_Configs_base64_Sub.txt
