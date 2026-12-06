@@ -1,12 +1,5 @@
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:8620?sni=t07.emfast.top#✅@AR14N24b [1]
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=t07.emfast.top#@meliproxyy
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756#@pass_net 2
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@172.86.126.128:443?allowInsecure=1&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&host=uuu-2-8uuu.ccc3cosmo.top&path=/images#🇺🇸 [1]
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@165.22.87.79:443?allowInsecure=1&sni=0o3vr2n5k2.bpuk2026.top&type=ws&host=0o3vr2n5k2.bpuk2026.top&path=/images#🇬🇧
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@eukhost.com:443?allowInsecure=1&sni=0o3vr2n5k2.bpuk2026.top&type=ws&host=0o3vr2n5k2.bpuk2026.top&path=/images#✅@AR14N24b [2]
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&sni=hk.catxstar.com#✅@AR14N24b [3]
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@206.189.151.133:443?allowInsecure=1&sni=hkk-2-8hhh.ccc3cosmo.top&type=ws&host=hkk-2-8hhh.ccc3cosmo.top&path=/images#🇭🇰
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@85.237.207.141:443?allowInsecure=1&sni=44-ml-2.ccc4vortex.top&type=ws&host=44-ml-2.ccc4vortex.top&path=/images#✅@AR14N24b [4]
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@45.192.200.133:443?allowInsecure=1&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&host=uuu-2-8uuu.ccc3cosmo.top&path=/images#🇺🇸 [2]
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@43651efe.cf.877774.xyz:443?allowInsecure=1&sni=hkk-2-8hhh.ccc3cosmo.top&type=ws&host=hkk-2-8hhh.ccc3cosmo.top&path=/images#✅@AR14N24b [5]
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@3456f1.cloudflare.182682.xyz:443?allowInsecure=1&sni=44-ml-2.ccc4vortex.top&type=ws&host=44-ml-2.ccc4vortex.top&path=/images#🇲🇾
+trojan://2izngiskogrhpolv@95.182.93.183:8443?allowInsecure=1&insecure=1&security=tls&fp=firefox&alpn=http%2F1.1%2Ch3%2Ch2&type=ws&path=%2FYektaCloud----%40YektaCloud----%40YektaCloud----%40YektaCloud----%40YektaCloud----%40YektaCloud----%40YektaCloud----%40YektaCloud----%40YektaCloud----%40YektaCloud----%40YektaCloud----%40YektaCloud----%40YektaCloud----%40YektaCloud----%40YektaCloud----%40YektaCloud#✅@AR14N24b [1]
+trojan://3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV@fr.pipewer.com:8443?security=tls&alpn=http%2F1.1&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&sni=fr.pipewer.com#✅@AR14N24b [2]
+trojan://M8Y-wBehs9poN-tL7BZyjntoarpZWHfW@177.202.92.11:443?fp=chrome&security=tls&insecure=0&sni=nltroja1.cryposikel.ru&allowInsecure=0&path=/trojan&type=ws#AhmadV2ray 🇳🇱
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com#✅@AR14N24b [3]
+trojan://7b3109586b86483e3cfbe7acf298df37@77.216.138.73:2083?alpn=h2%2Chttp%2F1.1&fp=firefox&sni=v.bitfabric.cam#✅@AR14N24b [4]
