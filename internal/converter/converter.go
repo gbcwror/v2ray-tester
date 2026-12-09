@@ -7,6 +7,7 @@ import (
 	"net/url"
 	"strconv"
 	"strings"
+	"time"
 )
 
 type M = map[string]any
@@ -23,6 +24,12 @@ var protocolPrefixes = []struct {
 	{"hy2://", "hysteria2"},
 	{"wireguard://", "wireguard"},
 	{"wg://", "wireguard"},
+}
+
+type LinkItem struct {
+	Link      string
+	Date      time.Time
+	IsChannel bool
 }
 
 func GetProtocol(link string) string {
@@ -584,14 +591,48 @@ func buildStreamSettings(params url.Values) M {
 }
 
 func Deduplicate(links []string) []string {
-	seen := make(map[string]struct{}, len(links))
-	out := make([]string, 0, len(links))
-	for _, l := range links {
-		k := dedupKey(l)
-		if _, ok := seen[k]; !ok {
-			seen[k] = struct{}{}
-			out = append(out, l)
+	items := make([]LinkItem, len(links))
+	for i, l := range links {
+		items[i] = LinkItem{Link: l, IsChannel: false}
+	}
+	return DeduplicatePrioritized(items)
+}
+
+func DeduplicatePrioritized(items []LinkItem) []string {
+	type record struct {
+		item LinkItem
+		idx  int
+	}
+
+	best := make(map[string]record)
+	var order []string
+
+	for _, item := range items {
+		k := dedupKey(item.Link)
+		existing, exists := best[k]
+		if !exists {
+			best[k] = record{item: item, idx: len(order)}
+			order = append(order, k)
+			continue
 		}
+
+		replace := false
+		if item.IsChannel && !existing.item.IsChannel {
+			replace = true
+		} else if item.IsChannel && existing.item.IsChannel {
+			if item.Date.Before(existing.item.Date) {
+				replace = true
+			}
+		}
+
+		if replace {
+			best[k] = record{item: item, idx: existing.idx}
+		}
+	}
+
+	out := make([]string, len(order))
+	for _, rec := range best {
+		out[rec.idx] = rec.item.Link
 	}
 	return out
 }

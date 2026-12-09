@@ -80,7 +80,7 @@ func main() {
 	cfChecker := cfcheck.New(cfg.CloudflareURL)
 	fmt.Println()
 
-	var channelLinks []string
+	var channelLinks []telegram.ScrapedLink
 	channels := telegram.LoadChannels(cfg.Channels)
 	if len(channels) > 0 {
 		tgCfg := telegram.Config{
@@ -106,14 +106,27 @@ func main() {
 	}
 	fmt.Println()
 
-	allLinks := append(channelLinks, subLinks...)
+	var items []converter.LinkItem
+	for _, cl := range channelLinks {
+		items = append(items, converter.LinkItem{
+			Link:      cl.Link,
+			Date:      cl.Date,
+			IsChannel: true,
+		})
+	}
+	for _, sl := range subLinks {
+		items = append(items, converter.LinkItem{
+			Link:      sl,
+			IsChannel: false,
+		})
+	}
 
-	if len(allLinks) == 0 {
+	if len(items) == 0 {
 		log.Fatal("Error: No configs fetched from any source")
 	}
-	log.Printf("Total fetched: %d (channels: %d, subscriptions: %d)", len(allLinks), len(channelLinks), len(subLinks))
 
-	allLinks = converter.Deduplicate(allLinks)
+	log.Printf("Total fetched: %d (channels: %d, subscriptions: %d)", len(items), len(channelLinks), len(subLinks))
+	allLinks := converter.DeduplicatePrioritized(items)
 	log.Printf("After dedup: %d", len(allLinks))
 
 	supported := make([]string, 0, len(allLinks))

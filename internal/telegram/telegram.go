@@ -32,6 +32,12 @@ type Config struct {
 	Workers      int
 }
 
+type ScrapedLink struct {
+	Link    string
+	Date    time.Time
+	Channel string
+}
+
 type channelMessage struct {
 	id      int
 	date    time.Time
@@ -43,7 +49,7 @@ type channelResult struct {
 	channel           string
 	messagesScanned   int
 	messagesWithLinks int
-	links             []string
+	links             []ScrapedLink
 	pages             int
 	duration          time.Duration
 	err               error
@@ -118,7 +124,7 @@ func normalizeChannel(input string) string {
 	return s
 }
 
-func ScrapeAll(channels []string, cfg Config) []string {
+func ScrapeAll(channels []string, cfg Config) []ScrapedLink {
 	if len(channels) == 0 {
 		return nil
 	}
@@ -141,7 +147,7 @@ func ScrapeAll(channels []string, cfg Config) []string {
 
 	wg.Wait()
 
-	var allLinks []string
+	var allLinks []ScrapedLink
 	totalLinks := 0
 
 	for _, r := range results {
@@ -172,7 +178,7 @@ func scrapeChannel(channel string, cfg Config) channelResult {
 	client := &http.Client{Timeout: 30 * time.Second}
 	userAgent := "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 
-	var allLinks []string
+	var allLinks []ScrapedLink
 	messagesScanned := 0
 	messagesWithLinks := 0
 	beforeID := 0
@@ -208,7 +214,13 @@ func scrapeChannel(channel string, cfg Config) channelResult {
 			messagesScanned++
 			if len(msg.links) > 0 {
 				messagesWithLinks++
-				allLinks = append(allLinks, msg.links...)
+				for _, link := range msg.links {
+					allLinks = append(allLinks, ScrapedLink{
+						Link:    link,
+						Date:    msg.date,
+						Channel: msg.channel,
+					})
+				}
 			}
 		}
 
