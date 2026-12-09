@@ -1,8 +1,5 @@
-trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?allowInsecure=1&sni=jiangjc.pages.dev&type=ws&host=jiangjc.pages.dev&path=/#🇨🇦
-trojan://B-70cy1QP1N_4kLM9gmHoJH6_9Ab4dmg@151.115.101.137:443?security=tls&sni=static.24ip.me&alpn=h2%2Chttp%2F1.1&fp=firefox#[🇵🇱]t.me/ConfigsHub
+trojan://UX82473651@loving-elf.otter826.click:443?mux=1&allowInsecure=1&sni=loving-elf.otter826.click#[🇬🇧]t.me/ConfigsHub
+trojan://4IDIzqnnVz_SYEklRsLXuVxct-oQpjue@no.krypton.info.tr:967?security=reality&type=tcp&headerType=none&host=no.krypton.info.tr&sni=cbc.ca&fp=chrome&alpn=h3,h2,http/1.1&pbk=y793ZSD-8V_3cvSZZOkPQznD0M-XS6PnW9TChOH4ak4&sid=32c65dd44fbb12ae#@filembad
 trojan://h8dhLh-35rDZgGLgWpDQsZXQ1FUR0vHR@151.115.101.137:443?type=tcp&security=tls&sni=static.24ip.me#@pass_net 1
+trojan://B-70cy1QP1N_4kLM9gmHoJH6_9Ab4dmg@151.115.101.137:443?security=tls&sni=static.24ip.me&alpn=h2%2Chttp%2F1.1&fp=firefox#✅@AR14N24b
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&sni=hk.catxstar.com#🇩🇪
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@leviko-sg7036.shopingggg.ir:20003?security=tls&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=hk.catxstar.com#ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🎃
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?security=tls&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&sni=t21.emnode.top#Channel id: @ConfigV2RayNG 🇩🇪 [1]
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=t29.emnode.top#Channel id: @ConfigV2RayNG 🇩🇪 [2]
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t29.emnode.top:3232?type=tcp&security=tls&fp=chrome&sni=t29.emnode.top#@VPsave
