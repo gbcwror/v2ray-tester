@@ -1,17 +1,7 @@
-trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?allowInsecure=1&sni=jiangjc.pages.dev&type=ws&host=jiangjc.pages.dev&path=/#🇨🇦
 trojan://UX82473651@logical-kodiak.otter826.click:443?allowInsecure=1#📶72@oneclickvpnkeys
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com&type=tcp#✅@AR14N24b [1]
-trojan://UX82473651@inviting-serval.otter826.click:443?mux=1&allowInsecure=1&sni=inviting-serval.otter826.click#🇦🇺242840 | ⚡️Telegram = t.me/SOSkeyNET
-trojan://UX82473651@glad-mallard.otter826.click:443?mux=1&allowInsecure=1&sni=glad-mallard.otter826.click#🇦🇺242839 | ⚡️Telegram = t.me/SOSkeyNET
-trojan://UX82473651@liked-doe.otter826.click:443?mux=1&allowInsecure=1&sni=liked-doe.otter826.click#🇦🇺242838 | ⚡️Telegram = t.me/SOSkeyNET
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#@pass_net 2 [1]
-trojan://B-70cy1QP1N_4kLM9gmHoJH6_9Ab4dmg@151.115.101.137:443?security=tls&sni=static.24ip.me&alpn=h2,http/1.1&fp=chrome#@pass_net 2 [2]
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&sni=hk.catxstar.com#🇩🇪
+trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#@pass_net 2
 trojan://UX82473651@185.14.47.138:443/?type=tcp&security=tls&sni=peaceful-lamprey.otter826.click&allowInsecure=1#🇭🇰11@exclavevpn
-trojan://iG9pPYQdcO@272727-uwbsbshsusu-2880000000.kafsh-topakin.ir:33569?security=reality&pbk=wq92RjqAuXWclOxec9u6g-5D6iAj6N4W0KIvu_6jXF4&fp=chrome&type=grpc&serviceName=BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray&sni=www.bp.com&sid=e87319#✅@AR14N24b [2]
-trojan://iG9pPYQdcO@272727-uwbsbshsusu-2880000000.kafsh-topakin.ir:24538?security=reality&pbk=-Cx9fNgQnh6qcukIl2dC7Spxk5dNt1JLDPd3FBhL6jk&fp=firefox&type=grpc&serviceName=BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray------BanV2ray&sni=www.techradar.com&sid=20537a55#✅@AR14N24b [3]
-trojan://06cf12a7fab279375e55e2f0cfdef381@ja304.magiclampcloud.cn:59443?allowInsecure=1#[🇨🇳]t.me/ConfigsHub
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@144.48.80.235:20003/?type=tcp&security=tls&sni=hk.catxstar.com#🇩🇪13@exclavevpn
 trojan://UX82473651@peaceful-lamprey.otter826.click:443?allowInsecure=1&sni=peaceful-lamprey.otter826.click#@OutlineReleasedKey
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?security=tls&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&sni=t21.emnode.top#Channel id: @ConfigV2RayNG 🇩🇪 [1]
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=t29.emnode.top#Channel id: @ConfigV2RayNG 🇩🇪 [2]
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&sni=hk.catxstar.com#🇩🇪
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@45.129.228.124:20003?allowInsecure=1&sni=hk.catxstar.com&type=tcp#🇩🇪07 | ⚡Telegram = t.me/ex_proxies
+trojan://06cf12a7fab279375e55e2f0cfdef381@ja304.magiclampcloud.cn:59443?allowInsecure=1#[16247] - Telegram : @V2All
