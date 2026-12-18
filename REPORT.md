@@ -2,7 +2,7 @@
 
 Auto-tested proxy configurations, updated every 12 hours.
 
-> Last update: 2026-12-18 04:39 UTC
+> Last update: 2026-12-18 17:32 UTC
 
 ---
 
@@ -10,12 +10,12 @@ Auto-tested proxy configurations, updated every 12 hours.
 
 | Protocol | Working Configs | Files |
 |:--------:|:---------------:|:-----:|
-| VLESS | 309 | 1 |
-| VMess | 247 | 1 |
-| Shadowsocks | 492 | 1 |
-| Trojan | 13 | 1 |
-| Cloudflare | 62 | 1 |
-| **Total** | **1123** | **5** |
+| VLESS | 408 | 1 |
+| VMess | 311 | 1 |
+| Shadowsocks | 581 | 2 |
+| Trojan | 12 | 1 |
+| Cloudflare | 35 | 1 |
+| **Total** | **1347** | **6** |
 
 ---
 
@@ -23,7 +23,7 @@ Auto-tested proxy configurations, updated every 12 hours.
 
 ### VLESS
 
-> VLESS 1 (309 configs)
+> VLESS 1 (408 configs)
 ```
 https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/vless/vless-1.txt
 ```
@@ -31,7 +31,7 @@ https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/vless/vless-
 
 ### VMess
 
-> VMess 1 (247 configs)
+> VMess 1 (311 configs)
 ```
 https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/vmess/vmess-1.txt
 ```
@@ -39,15 +39,20 @@ https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/vmess/vmess-
 
 ### Shadowsocks
 
-> Shadowsocks 1 (492 configs)
+> Shadowsocks 1 (500 configs)
 ```
 https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/ss/ss-1.txt
+```
+
+> Shadowsocks 2 (81 configs)
+```
+https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/ss/ss-2.txt
 ```
 
 
 ### Trojan
 
-> Trojan 1 (13 configs)
+> Trojan 1 (12 configs)
 ```
 https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/trojan/trojan-1.txt
 ```
@@ -55,7 +60,7 @@ https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/trojan/troja
 
 ### Cloudflare
 
-> Cloudflare 1 (62 configs)
+> Cloudflare 1 (35 configs)
 ```
 https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/cloudflare/cf-1.txt
 ```
