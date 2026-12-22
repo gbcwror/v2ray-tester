@@ -2,7 +2,7 @@
 
 Auto-tested proxy configurations, updated every 12 hours.
 
-> Last update: 2026-12-21 20:56 UTC
+> Last update: 2026-12-22 06:00 UTC
 
 ---
 
@@ -10,12 +10,12 @@ Auto-tested proxy configurations, updated every 12 hours.
 
 | Protocol | Working Configs | Files |
 |:--------:|:---------------:|:-----:|
-| VLESS | 545 | 2 |
-| VMess | 492 | 1 |
-| Shadowsocks | 701 | 2 |
-| Trojan | 14 | 1 |
-| Cloudflare | 9 | 1 |
-| **Total** | **1761** | **7** |
+| VLESS | 506 | 2 |
+| VMess | 502 | 2 |
+| Shadowsocks | 741 | 2 |
+| Trojan | 15 | 1 |
+| Cloudflare | 23 | 1 |
+| **Total** | **1787** | **8** |
 
 ---
 
@@ -28,7 +28,7 @@ Auto-tested proxy configurations, updated every 12 hours.
 https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/vless/vless-1.txt
 ```
 
-> VLESS 2 (45 configs)
+> VLESS 2 (6 configs)
 ```
 https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/vless/vless-2.txt
 ```
@@ -36,9 +36,14 @@ https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/vless/vless-
 
 ### VMess
 
-> VMess 1 (492 configs)
+> VMess 1 (500 configs)
 ```
 https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/vmess/vmess-1.txt
+```
+
+> VMess 2 (2 configs)
+```
+https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/vmess/vmess-2.txt
 ```
 
 
@@ -49,7 +54,7 @@ https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/vmess/vmess-
 https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/ss/ss-1.txt
 ```
 
-> Shadowsocks 2 (201 configs)
+> Shadowsocks 2 (241 configs)
 ```
 https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/ss/ss-2.txt
 ```
@@ -57,7 +62,7 @@ https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/ss/ss-2.txt
 
 ### Trojan
 
-> Trojan 1 (14 configs)
+> Trojan 1 (15 configs)
 ```
 https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/trojan/trojan-1.txt
 ```
@@ -65,7 +70,7 @@ https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/trojan/troja
 
 ### Cloudflare
 
-> Cloudflare 1 (9 configs)
+> Cloudflare 1 (23 configs)
 ```
 https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/cloudflare/cf-1.txt
 ```
