@@ -1,15 +1,15 @@
-trojan://qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3@186.241.106.5:443?security=tls&sni=186.241.106.5#✅@AR14N24b [1]
 trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&allowInsecure=1#@OutlineReleasedKey [1]
 trojan://UX82473651@94.177.131.173:443?sni=logical-kodiak.otter826.click&type=tcp#@OutlineReleasedKey [2]
 trojan://UX82473651@logical-kodiak.otter826.click:443?allowInsecure=1#@OutlineReleasedKey [3]
-trojan://UX82473651@87.121.33.206:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=inviting-serval.otter826.click#[🇦🇺]t.me/ConfigsHub
-trojan://UX82473651@glad-mallard.otter826.click:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=glad-mallard.otter826.click#✅@AR14N24b [2]
-trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=%2Ftrojan-cf&security=tls&insecure=0&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#@v2ray313 کانالمون 🍗
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com#@pass_net 2
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?allowInsecure=0&sni=hk.catxstar.com#@fastkanfig
 trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#@OutlineReleasedKey [4]
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com#🇩🇪
+trojan://UX82473651@glad-mallard.otter826.click:443?type=tcp&security=tls&headerType=none&sni=glad-mallard.otter826.click&insecure=1&allowInsecure=1#✅@AR14N24b
+trojan://UX82473651@87.121.33.206:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=inviting-serval.otter826.click#[🇦🇺]t.me/ConfigsHub
 trojan://UX82473651@peaceful-lamprey.otter826.click:443?sni=peaceful-lamprey.otter826.click&type=tcp#@OutlineReleasedKey [5]
 trojan://UX82473651@185.14.47.138:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=peaceful-lamprey.otter826.click#@NexGozar | 13
-trojan://970cff306f67f10cb3aa6cad2f73c2e2@ja262.magiclampcloud.cn:59443?allowInsecure=0&sni=ja262.magiclampcloud.cn&type=tcp#[🇨🇳]t.me/ConfigsHub [1]
-trojan://607b0b8b84b34c30d28be76fd6be439d@tyy129.magiclampcloud.com:59443?type=tcp#[🇨🇳]t.me/ConfigsHub [2]
-trojan://mI7wiFfe88IJluAcsjrTeA@6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir:4075?type=tcp&security=tls&sni=e2295065d9dfa0c4.valfena.ir#✅@AR14N24b [3]
+trojan://e1cb7ebf88a4b935a9ccc5378660ecc2@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#[🇨🇳]t.me/ConfigsHub [1]
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com#🇩🇪
+trojan://bb611501dbb9aea577fd803fe11e945d@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#[🇨🇳]t.me/ConfigsHub [2]
+trojan://607b0b8b84b34c30d28be76fd6be439d@tyy129.magiclampcloud.com:59443?type=tcp#[🇨🇳]t.me/ConfigsHub [3]
+trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=%2Ftrojan-cf&security=tls&insecure=0&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#@v2ray313 کانالمون 🍗
+trojan://970cff306f67f10cb3aa6cad2f73c2e2@ja262.magiclampcloud.cn:59443?allowInsecure=0&sni=ja262.magiclampcloud.cn&type=tcp#[🇨🇳]t.me/ConfigsHub [4]
