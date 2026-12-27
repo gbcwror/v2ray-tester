@@ -76,7 +76,7 @@ func testOne(link, testURL string, timeout time.Duration) int {
 	}
 
 	fullConfig := converter.M{
-		"log": converter.M{"loglevel": "warning"},
+		"log": converter.M{"loglevel": "none"},
 		"outbounds": []converter.M{
 			outbound,
 		},
