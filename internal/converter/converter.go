@@ -27,9 +27,10 @@ var protocolPrefixes = []struct {
 }
 
 type LinkItem struct {
-	Link      string
-	Date      time.Time
-	IsChannel bool
+	Link       string
+	Date       time.Time
+	IsExisting bool
+	IsChannel  bool
 }
 
 func GetProtocol(link string) string {
@@ -617,7 +618,11 @@ func DeduplicatePrioritized(items []LinkItem) []string {
 		}
 
 		replace := false
-		if item.IsChannel && !existing.item.IsChannel {
+		if item.IsExisting && !existing.item.IsExisting {
+			replace = true
+		} else if !item.IsExisting && existing.item.IsExisting {
+			replace = false
+		} else if item.IsChannel && !existing.item.IsChannel {
 			replace = true
 		} else if item.IsChannel && existing.item.IsChannel {
 			if item.Date.Before(existing.item.Date) {

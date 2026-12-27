@@ -18,35 +18,37 @@ import (
 )
 
 type Config struct {
-	Subscriptions       string `json:"subscriptions"`
-	Channels            string `json:"channels"`
-	ChannelMaxAgeDays   int    `json:"channel_max_age_days"`
-	ChannelMaxPages     int    `json:"channel_max_pages"`
-	ChannelRequestDelay int    `json:"channel_request_delay_ms"`
-	ChannelConcurrent   int    `json:"channel_concurrent"`
-	TestURL             string `json:"test_url"`
-	Timeout             int    `json:"timeout"`
-	Concurrent          int    `json:"concurrent"`
-	PerFile             int    `json:"per_file"`
-	OutputDir           string `json:"output_dir"`
-	ReportFile          string `json:"report_file"`
-	CloudflareURL       string `json:"cloudflare_ips_url"`
+	Subscriptions         string `json:"subscriptions"`
+	Channels              string `json:"channels"`
+	ChannelMaxAgeDays     int    `json:"channel_max_age_days"`
+	ChannelMaxPages       int    `json:"channel_max_pages"`
+	ChannelRequestDelay   int    `json:"channel_request_delay_ms"`
+	ChannelConcurrent     int    `json:"channel_concurrent"`
+	TestURL               string `json:"test_url"`
+	Timeout               int    `json:"timeout"`
+	Concurrent            int    `json:"concurrent"`
+	PerFile               int    `json:"per_file"`
+	OutputDir             string `json:"output_dir"`
+	ReportFile            string `json:"report_file"`
+	CloudflareURL         string `json:"cloudflare_ips_url"`
+	RetainExistingConfigs bool   `json:"retain_existing_configs"`
 }
 
 func loadConfig(path string) (*Config, error) {
 	cfg := &Config{
-		Subscriptions:       "subscription.txt",
-		Channels:            "channels.txt",
-		ChannelMaxAgeDays:   14,
-		ChannelMaxPages:     50,
-		ChannelRequestDelay: 500,
-		ChannelConcurrent:   10,
-		TestURL:             "http://gstatic.com/generate_204",
-		Timeout:             5,
-		Concurrent:          300,
-		PerFile:             500,
-		OutputDir:           "configs",
-		ReportFile:          "REPORT.md",
+		Subscriptions:         "subscription.txt",
+		Channels:              "channels.txt",
+		ChannelMaxAgeDays:     14,
+		ChannelMaxPages:       50,
+		ChannelRequestDelay:   500,
+		ChannelConcurrent:     10,
+		TestURL:               "http://gstatic.com/generate_204",
+		Timeout:               5,
+		Concurrent:            300,
+		PerFile:               500,
+		OutputDir:             "configs",
+		ReportFile:            "REPORT.md",
+		RetainExistingConfigs: true,
 	}
 
 	data, err := os.ReadFile(path)
@@ -73,12 +75,21 @@ func main() {
 
 	log.SetFlags(0)
 	log.Printf("v2ray Config Tester (Go, in-process Xray)")
-	log.Printf("Go %s | %s/%s | Concurrency=%d | Timeout=%ds",
-		runtime.Version(), runtime.GOOS, runtime.GOARCH, cfg.Concurrent, cfg.Timeout)
+	log.Printf("Go %s | %s/%s | Concurrency=%d | Timeout=%ds | RetainExisting=%t",
+		runtime.Version(), runtime.GOOS, runtime.GOARCH, cfg.Concurrent, cfg.Timeout, cfg.RetainExistingConfigs)
 	fmt.Println()
 
 	cfChecker := cfcheck.New(cfg.CloudflareURL)
 	fmt.Println()
+
+	var existingLinks []string
+	if cfg.RetainExistingConfigs {
+		existingLinks = output.LoadExistingConfigs(cfg.OutputDir)
+		if len(existingLinks) > 0 {
+			log.Printf("Loaded %d existing config(s) from %s", len(existingLinks), cfg.OutputDir)
+			fmt.Println()
+		}
+	}
 
 	var channelLinks []telegram.ScrapedLink
 	channels := telegram.LoadChannels(cfg.Channels)
@@ -99,7 +110,7 @@ func main() {
 	var subLinks []string
 	subLinks, err = fetcher.FetchAll(cfg.Subscriptions)
 	if err != nil {
-		if len(channelLinks) == 0 {
+		if len(channelLinks) == 0 && len(existingLinks) == 0 {
 			log.Fatalf("Fetch error: %v", err)
 		}
 		log.Printf("Subscription fetch warning: %v", err)
@@ -107,6 +118,12 @@ func main() {
 	fmt.Println()
 
 	var items []converter.LinkItem
+	for _, el := range existingLinks {
+		items = append(items, converter.LinkItem{
+			Link:       el,
+			IsExisting: true,
+		})
+	}
 	for _, cl := range channelLinks {
 		items = append(items, converter.LinkItem{
 			Link:      cl.Link,
@@ -125,7 +142,8 @@ func main() {
 		log.Fatal("Error: No configs fetched from any source")
 	}
 
-	log.Printf("Total fetched: %d (channels: %d, subscriptions: %d)", len(items), len(channelLinks), len(subLinks))
+	log.Printf("Total pool: %d (existing: %d, channels: %d, subscriptions: %d)",
+		len(items), len(existingLinks), len(channelLinks), len(subLinks))
 	allLinks := converter.DeduplicatePrioritized(items)
 	log.Printf("After dedup: %d", len(allLinks))
 

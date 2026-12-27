@@ -31,6 +31,35 @@ type FileInfo struct {
 	Path  string
 }
 
+func LoadExistingConfigs(outputDir string) []string {
+	if _, err := os.Stat(outputDir); os.IsNotExist(err) {
+		return nil
+	}
+	var links []string
+	seen := make(map[string]struct{})
+	_ = filepath.Walk(outputDir, func(path string, info os.FileInfo, err error) error {
+		if err != nil || info.IsDir() || !strings.HasSuffix(info.Name(), ".txt") {
+			return nil
+		}
+		data, err := os.ReadFile(path)
+		if err != nil {
+			return nil
+		}
+		for _, line := range strings.Split(string(data), "\n") {
+			line = strings.TrimSpace(line)
+			if line == "" || converter.GetProtocol(line) == "unknown" {
+				continue
+			}
+			if _, ok := seen[line]; !ok {
+				seen[line] = struct{}{}
+				links = append(links, line)
+			}
+		}
+		return nil
+	})
+	return links
+}
+
 func SaveResults(results []tester.Result, perFile int, outputDir string, cfChecker *cfcheck.Checker) (map[string][]FileInfo, error) {
 	byProto := make(map[string][]tester.Result)
 	var cfResults []tester.Result
