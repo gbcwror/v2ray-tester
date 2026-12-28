@@ -1,5 +1,6 @@
 trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&type=tcp#@pass_net 1
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?allowInsecure=0&sni=hk.catxstar.com#@fastkanfig
-trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=%2Ftrojan-cf&security=tls&insecure=0&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#@v2ray313 کانالمون 🍗
-trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com&fp=&type=tcp#@OutlineReleasedKey
+trojan://CiK7coMJSTGbfhRFYJGCDJQM@eu1.px.enzonic.com:21402?sni=eu1.px.enzonic.com&alpn=h2%2Chttp%2F1.1#[🇫🇷]t.me/ConfigsHub
 trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#@pass_net 4
+trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com&fp=&type=tcp#@OutlineReleasedKey
+trojan://43deb843e3f5da502d0b394995fc42d2@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&allowInsecure=1#[🇨🇳]t.me/ConfigsHub
+trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=%2Ftrojan-cf&security=tls&insecure=0&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#@v2ray313 کانالمون 🍗
