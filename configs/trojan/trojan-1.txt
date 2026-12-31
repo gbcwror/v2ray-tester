@@ -1,8 +1,19 @@
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#@pass_net 4
-trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com&fp=&type=tcp#@OutlineReleasedKey [2]
-trojan://81f683c3f594588c69c9494526a57f3d@171.15.37.203:59443?sni=ja304.magiclampcloud.cn&type=tcp#[🇨🇳]t.me/ConfigsHub
-trojan://hgjkkjk66-vpnjantit.com@13.143.171.36:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none#@fastkanfig
+trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?allowInsecure=1&sni=jiangjc.pages.dev&type=ws&host=jiangjc.pages.dev&path=/#🇸🇬
+trojan://hgjkkjk66-vpnjantit.com@13.143.171.36:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none#@fastkanfig [1]
 trojan://hgjkkjk66-vpnjantit.com@be1.vpnjantit.com:8443#☃️8@oneclickvpnkeys
-trojan://35d0b407d742f02e3aceaa9c28f60e15@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&allowInsecure=1#[🇨🇳]t.me/ConfigsHub [1]
+trojan://01bb2e90-b0a3-8fea-2e5e-111cea1e3e7a@http.dev:443?path=%2FeyJqdW5rIjoiU1lRWEQyblRrSGUiLCJwcm90b2NvbCI6InRyIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6W10sInJlbGF5SWR4Ijo0fQ%3D%3D&security=tls&insecure=0&host=d1.charlie4871.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=d1.charlie4871.workers.dev#@ConfigV2RayNG
+trojan://t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX@78.17.171.140:2053?path=/2fc2ec03a65d451dffa4592d68c43a29?&security=tls&alpn=http/1.1&insecure=0&host=ra-p1.victorycloud.ru&type=ws&allowInsecure=0&sni=ra-p1.victorycloud.ru#@fastkanfig [2]
+trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@31.58.46.233:443?type=grpc&security=tls&serviceName=reserve&sni=lv.bloody-vpn.fun&fp=chrome&alpn=h2#@fastkanfig [3]
+trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@lv.bloody-vpn.fun:443?type=grpc&security=tls&serviceName=reserve&sni=lv.bloody-vpn.fun&fp=chrome&alpn=h2#@fastkanfig [4]
+trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com&fp=&type=tcp#@OutlineReleasedKey [2]
+trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#@pass_net 4
 trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=%2Ftrojan-cf&security=tls&insecure=0&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#@v2ray313 کانالمون 🍗
+trojan://81f683c3f594588c69c9494526a57f3d@171.15.37.203:59443?sni=ja304.magiclampcloud.cn&type=tcp#[🇨🇳]t.me/ConfigsHub [1]
+trojan://5f9b5bfbf52c85aeddefdca3abc694b1@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&allowInsecure=1#[🇨🇳]t.me/ConfigsHub [2]
+trojan://aea165cb7f5890ff234bc2b8a7fb0de8@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#[🇨🇳]t.me/ConfigsHub [3]
+trojan://a74c18e385d4df373ae7871c331cc88b@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#[🇨🇳]t.me/ConfigsHub [4]
+trojan://35d0b407d742f02e3aceaa9c28f60e15@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&allowInsecure=1#[🇨🇳]t.me/ConfigsHub [1]
+trojan://1a4dbf8b75346468b85c8d7f70c0cc75@ja304.magiclampcloud.cn:59443?type=tcp#[🇨🇳]t.me/ConfigsHub [5]
+trojan://6eef2727659a8135ac79419c64aa2f87@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn&type=tcp#[🇨🇳]t.me/ConfigsHub [6]
 trojan://43deb843e3f5da502d0b394995fc42d2@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&allowInsecure=1#[🇨🇳]t.me/ConfigsHub [2]
+trojan://06cf12a7fab279375e55e2f0cfdef381@ja304.magiclampcloud.cn:59443?type=tcp#[🇨🇳]t.me/ConfigsHub [7]
