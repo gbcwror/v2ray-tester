@@ -2,7 +2,7 @@
 
 Auto-tested proxy configurations, updated every 12 hours.
 
-> Last update: 2027-01-01 19:37 UTC
+> Last update: 2027-01-02 05:28 UTC
 
 ---
 
@@ -10,11 +10,11 @@ Auto-tested proxy configurations, updated every 12 hours.
 
 | Protocol | Working Configs | Files |
 |:--------:|:---------------:|:-----:|
-| VLESS | 893 | 2 |
-| VMess | 700 | 2 |
-| Shadowsocks | 1096 | 3 |
-| Trojan | 26 | 1 |
-| Cloudflare | 19 | 1 |
+| VLESS | 876 | 2 |
+| VMess | 702 | 2 |
+| Shadowsocks | 1104 | 3 |
+| Trojan | 27 | 1 |
+| Cloudflare | 25 | 1 |
 | **Total** | **2734** | **9** |
 
 ---
@@ -28,7 +28,7 @@ Auto-tested proxy configurations, updated every 12 hours.
 https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/vless/vless-1.txt
 ```
 
-> VLESS 2 (393 configs)
+> VLESS 2 (376 configs)
 ```
 https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/vless/vless-2.txt
 ```
@@ -41,7 +41,7 @@ https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/vless/vless-
 https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/vmess/vmess-1.txt
 ```
 
-> VMess 2 (200 configs)
+> VMess 2 (202 configs)
 ```
 https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/vmess/vmess-2.txt
 ```
@@ -59,7 +59,7 @@ https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/ss/ss-1.txt
 https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/ss/ss-2.txt
 ```
 
-> Shadowsocks 3 (96 configs)
+> Shadowsocks 3 (104 configs)
 ```
 https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/ss/ss-3.txt
 ```
@@ -67,7 +67,7 @@ https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/ss/ss-3.txt
 
 ### Trojan
 
-> Trojan 1 (26 configs)
+> Trojan 1 (27 configs)
 ```
 https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/trojan/trojan-1.txt
 ```
@@ -75,7 +75,7 @@ https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/trojan/troja
 
 ### Cloudflare
 
-> Cloudflare 1 (19 configs)
+> Cloudflare 1 (25 configs)
 ```
 https://raw.githubusercontent.com/gbcwror/v2ray-tester/main/configs/cloudflare/cf-1.txt
 ```
